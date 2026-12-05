@@ -114,6 +114,7 @@ h2{font-size:30px;margin:0 0 8px;letter-spacing:-.01em}
 .shot:has(> img) .panel{display:none}
 .shot.duo:has(> img){display:flex;gap:28px;justify-content:center;align-items:center}
 .shot.duo > img{max-width:46%;margin:0}
+.shot > img.bare{box-shadow:none;border-radius:0}
 .panel{position:absolute;inset:0;padding:22px 24px;display:flex;flex-direction:column;gap:14px}
 .ph{display:flex;justify-content:space-between;align-items:center;font-size:12px;color:#94a3b8}
 .ph b{color:#f8fafc;font-size:14.5px}
@@ -363,7 +364,7 @@ footer a{color:var(--muted);margin-left:18px}
           <a class="pbtn" href="https://github.com/sweetyAT/CSV-JSON-Target-Schema-Data-Transformation-Pipeline" target="_blank" rel="noopener">CSV → JSON pipeline</a>
         </div>
       </div>
-      <div class="shot"><img src="img/dataquality.png" alt="Data quality framework" onerror="this.remove()">
+      <div class="shot"><img class="bare" src="img/dataquality.png" alt="Data quality framework app" onerror="this.remove()">
         <div class="panel">
           <div class="ph"><div class="dots"><i></i><i></i><i></i></div><b>Validation report</b><span>any CSV</span></div>
           <div class="tiles">
