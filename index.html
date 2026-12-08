@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Sweety Sharma | AI Engineer</title>
-<meta name="description" content="Sweety Sharma, AI Engineer in Esslingen, Germany. LLM evaluation, RAG and conversational AI.">
+<title>Sweety Sharma | Data Scientist</title>
+<meta name="description" content="Sweety Sharma, Data Scientist in Esslingen, Germany. LLM evaluation, RAG and conversational AI.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
@@ -100,6 +100,8 @@ h2{font-size:30px;margin:0 0 8px;letter-spacing:-.01em}
 .badge{background:var(--accent);color:#fff;font-size:11px;letter-spacing:.08em;padding:2px 9px;border-radius:999px}
 .ptext h3{font-size:clamp(24px,2.8vw,30px);font-weight:800;margin:0 0 14px;line-height:1.2}
 .ptext p{color:var(--muted);font-size:15.5px;line-height:1.85;margin:0 0 20px}
+.ptext p.res{color:var(--ink);background:var(--accent-soft);border-left:3px solid var(--accent);padding:10px 14px;border-radius:6px;margin-top:-6px}
+.ptext p.res b{color:var(--accent)}
 .pills{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
 .pills span{font-size:13px;font-weight:500;color:var(--accent);background:var(--accent-soft);border:1px solid var(--accent-soft);padding:3px 12px;border-radius:999px}
 .pbtns{display:flex;gap:12px;flex-wrap:wrap}
@@ -185,7 +187,7 @@ footer a{color:var(--muted);margin-left:18px}
    <div>
     <div class="hello">Hi, my name is</div>
     <h1>Sweety Sharma</h1>
-    <p class="title">AI Engineer · LLM Evaluation, RAG &amp; Conversational AI</p>
+    <p class="title">Data Scientist · LLM Evaluation, RAG &amp; Conversational AI</p>
     <p class="tag">I build LLM systems that people use every day, and I focus on the question that comes after the prototype: does it actually hold up?</p>
     <div class="loc">📍 Esslingen (near Stuttgart), Germany</div>
     <div class="btns">
@@ -207,14 +209,14 @@ footer a{color:var(--muted);margin-left:18px}
     <h2>About me</h2>
     <div class="about">
       <div>
-        <p>I'm an AI Engineer with an M.Sc. in Data Science from FAU Erlangen-Nürnberg. At Evocenta I work on conversational AI for voice and email assistants, from intent classification and vector databases to benchmarking the agent across 1,295 real use cases. At Hugo Boss I reduced chatbot hallucinations by 30% with a semantic routing layer and built an Excel ingestion pipeline used by 17,000+ employees. At Siemens Healthineers I worked on data pipelines, data quality and forecasting.</p>
-        <p>Much of my work is on German and English data, and evaluation is the part I care about most: test datasets, LLM-as-a-judge, guardrails, and measuring quality, cost and latency before and after release.</p>
+        <p>I&rsquo;m a Data Scientist with about three years in AI and data at Evocenta, Hugo Boss and Siemens Healthineers. At Evocenta I test and improve AI assistants for clients such as the Bundeswehr, DGUV and VHS, in German and English.</p>
+        <p>For example, I found that our assistant&rsquo;s errors came from the LLM, while the search was right 99.9% of the time, which showed the team where to fix it. I&rsquo;d bring this focus on measurable quality to any team building AI assistants for German-speaking users.</p>
       </div>
       <div class="facts">
         <div class="fact"><b>Location</b><span>Esslingen, Germany</span></div>
         <div class="fact"><b>Education</b><span>M.Sc. Data Science, FAU</span></div>
         <div class="fact"><b>Experience</b><span>~3 years in AI &amp; data</span></div>
-        <div class="fact"><b>Languages</b><span>English C2 · German A2</span></div>
+        <div class="fact"><b>Languages</b><span>English C2 · German A2 (B1 in progress)</span></div>
         <div class="fact"><b>Open to</b><span>AI / LLM Engineer roles</span></div>
       </div>
     </div>
@@ -229,7 +231,8 @@ footer a{color:var(--muted);margin-left:18px}
       <div class="ptext">
         <div class="pcat">RAG · Agentic AI <span class="badge">LIVE</span></div>
         <h3>Production-Grade RAG on Noisy Enterprise Documents</h3>
-        <p>A documentation assistant that answers questions about Kubernetes and Databricks, built for realistic conditions: the vector database also contains unrelated noise documents, users ask questions the documents cannot answer, and some inputs are prompt attacks or contain personal data. The pipeline is a LangGraph agent with two-stage retrieval (hybrid search plus cross-encoder reranking), a measured relevance threshold so it declines unanswerable questions instead of inventing answers, NeMo input and output guardrails, PII handling and an MCP server. It is evaluated with RAGAS on English and German golden datasets, covered by automated tests in CI, monitored with Logfire and deployable with Docker and Kubernetes. Replacing NeMo's built-in intent detection with an LLM classifier raised guardrail accuracy from 50% to 100% on the test set.</p>
+        <p>A chatbot that answers questions from Kubernetes and Databricks documentation and says &ldquo;I don&rsquo;t know&rdquo; instead of making things up. It is built for messy conditions: irrelevant documents in the database, questions the documents cannot answer, prompt attacks and personal data.</p>
+        <p class="res"><b>Result:</b> Blocked harmful and off-topic questions 100% of the time on the test set (up from 50%), evaluated in English and German.</p>
         <div class="pills"><span>LangGraph</span><span>FastAPI</span><span>Qdrant</span><span>RAGAS</span><span>NeMo Guardrails</span><span>MCP</span><span>Logfire</span><span>Docker</span><span>Kubernetes</span><span>GitHub Actions</span></div>
         <div class="pbtns">
           <a class="pbtn solid" href="https://sweety-rag-assistant.streamlit.app" target="_blank" rel="noopener">See live</a>
@@ -252,9 +255,34 @@ footer a{color:var(--muted);margin-left:18px}
 
     <div class="prow flip">
       <div class="ptext">
+        <div class="pcat">Multi-Agent · Evaluation</div>
+        <h3>Multi-Agent Customer Service Desk: Does a Team Beat a Single Agent?</h3>
+        <p>An AI service desk for a fictional German electronics shop. It reads customer emails, looks up orders and invoices, and writes the reply in German or English. I built it twice on the same tools, once as a single agent and once as a team of agents with a supervisor, specialists, a reviewer and a human approval step for risky actions, to test which one works better.</p>
+        <p class="res"><b>Result:</b> Policy search finds the right page in the top 3 results for 98% of questions (up from 90%). Both systems are tested on 150 hand-labelled emails, including privacy traps.</p>
+        <!-- TODO add result sentence: The multi-agent team [X] compared with the single agent. -->
+        <div class="pills"><span>Multi-Agent</span><span>MCP</span><span>Qdrant</span><span>Hybrid Search</span><span>SQLite</span><span>Groq</span><span>Evaluation</span><span>Python</span></div>
+        <!-- TODO add source code button when the repo is public -->
+      </div>
+      <div class="shot"><img src="img/multiagent.png" alt="Single agent vs. multi-agent team comparison" onerror="this.remove()">
+        <div class="panel">
+          <div class="ph"><div class="dots"><i></i><i></i><i></i></div><b>Multi-agent flow</b><span>DE / EN</span></div>
+          <div class="flow"><span>Email</span><em>→</em><span>Supervisor</span><em>→</em><span>Specialists</span><em>→</em><span>Reviewer</span><em>→</em><span>Human approval</span><em>→</em><span>Reply</span></div>
+          <div class="tiles">
+            <div class="tile" style="--c:#34d399"><b>90→98%</b><small>Top-3 retrieval</small></div>
+            <div class="tile" style="--c:#60a5fa"><b>150</b><small>Labelled test emails</small></div>
+            <div class="tile" style="--c:#fbbf24"><b>33 ms</b><small>Per search</small></div>
+          </div>
+          <div class="note">Same tools and test set for both systems · privacy traps included</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="prow">
+      <div class="ptext">
         <div class="pcat">Master's Thesis · On-Device ML · Biomedical</div>
         <h3>On-Device EMG Gesture Recognition for Spinal Cord Injury Patients</h3>
-        <p>EMG-based hand interfaces for people with spinal cord injury usually need an expert for sensor setup, calibration and classifier training. For my Master's thesis at FAU's Neuromuscular Physiology and Neural Interfacing lab, I built a self-contained Android app with Unity (C#) in which users record their own training data, train a personal classifier on the phone and use it for real-time gesture recognition, with no expert or internet connection needed. The 32-channel sEMG stream (2,000 Hz) is filtered, windowed and turned into 194 features, then classified by a small neural network trained on the device in under 30 seconds. In a study with 15 participants across 3, 5, 7 and 9 gestures, accuracy fell from 91.5% to 54.3% as gestures were added, mostly for finger and pinch gestures, while Rest and Power Grasp stayed reliable. Usability scored 83.7 on the System Usability Scale.</p>
+        <p>My Master&rsquo;s thesis at FAU Erlangen-N&uuml;rnberg: an Android app that recognises hand gestures from muscle signals in real time, built for people with spinal cord injury. Users record their own data and train a personal model on the phone in under 30 seconds, with no expert or internet connection needed.</p>
+        <p class="res"><b>Result:</b> 91.5% accuracy with 3 gestures in a study with 15 participants, and a usability score of 83.7 out of 100.</p>
         <div class="pills"><span>Unity</span><span>C#</span><span>Android</span><span>On-device ML</span><span>MLP</span><span>Signal Processing</span><span>Python</span><span>Friedman / Wilcoxon</span><span>UMAP</span></div>
         <div class="pbtns">
           <a class="pbtn solid" href="https://github.com/sweetyAT/emg-gesture-recognition-thesis" target="_blank" rel="noopener">Project page</a>
@@ -278,11 +306,12 @@ footer a{color:var(--muted);margin-left:18px}
       </div>
     </div>
 
-    <div class="prow">
+    <div class="prow flip">
       <div class="ptext">
         <div class="pcat">LLM Evaluation · Research</div>
         <h3>Language Bias in LLM-as-a-Judge</h3>
-        <p>LLM judges are widely used to evaluate chatbots and RAG systems, but most judge validation is done in English. This pilot study shows the same human-labelled MT-Bench answer pairs to a judge (gpt-oss-20b) in English and in German and checks whether its verdicts change. The judge agreed with human verdicts in 84.7% of cases in English and 82.2% in German; across 480 judgments the difference was not statistically significant (McNemar p = 0.55). The study also measured position bias, cost and latency. The same judge is used in the RAG project above, so the results show how far its German evaluations can be trusted.</p>
+        <p>Companies use an AI model as a &ldquo;judge&rdquo; to grade chatbot answers, but these judges are mostly tested in English. I checked whether a judge (gpt-oss-20b) grades the same answers differently when they are in German.</p>
+        <p class="res"><b>Result:</b> The judge agreed with human ratings in 84.7% of cases in English and 82.2% in German. Across 480 judgments, the difference was not statistically significant.</p>
         <div class="pills"><span>Python</span><span>Groq</span><span>gpt-oss-20b</span><span>MT-Bench</span><span>McNemar test</span></div>
         <div class="pbtns">
           <a class="pbtn solid" href="https://github.com/sweetyAT/llm-judge-language-bias" target="_blank" rel="noopener">Source code</a>
@@ -305,11 +334,12 @@ footer a{color:var(--muted);margin-left:18px}
       </div>
     </div>
 
-    <div class="prow flip">
+    <div class="prow">
       <div class="ptext">
         <div class="pcat">NLP · Benchmark</div>
         <h3>Intent Classification Benchmark: German vs. English</h3>
-        <p>Voice and email assistants send every request to an intent, but most intent benchmarks are English-only. This benchmark measures how much accuracy a German deployment gives up. It uses Amazon's MASSIVE dataset (60 intents), where every test sentence exists in both languages, so both are tested on the same requests. I compared four approaches: character TF-IDF, multilingual e5 embeddings with logistic regression and kNN, a fine-tuned multilingual MiniLM, and an open LLM (gpt-oss-20b via Groq, zero- and few-shot). Every neural model lost 4 to 6 points in German. e5 fell from 86.2% to 81.9%, the fine-tuned MiniLM from 82.9% to 77.1%, and the LLM from 80.9% to 75.9% (McNemar test, p &lt; 0.0001). Plain character TF-IDF barely moved (83.9% to 83.0%) and was the best German model. A model trained only on English scored just 70.0% on German, and the LLM never beat the trained e5 classifier. A Streamlit demo lets you type the same request in both languages and compare the predictions side by side.</p>
+        <p>Voice and email assistants first have to recognise what a customer wants (the intent). Most tests for this are English-only, so I measured how much accuracy is lost in German. I compared four approaches, from simple text matching to an LLM, on the same requests in both languages.</p>
+        <p class="res"><b>Result:</b> Neural models lost 4 to 6 percentage points in German. A simple character-based model stayed at 83% and was the best German model.</p>
         <div class="pills"><span>Python</span><span>scikit-learn</span><span>sentence-transformers</span><span>Hugging Face</span><span>Groq</span><span>SciPy</span><span>Streamlit</span><span>Pytest</span></div>
         <div class="pbtns">
           <a class="pbtn solid" href="https://github.com/sweetyAT/intent-bench-de-en" target="_blank" rel="noopener">Source code</a>
@@ -333,11 +363,12 @@ footer a{color:var(--muted);margin-left:18px}
       </div>
     </div>
 
-    <div class="prow">
+    <div class="prow flip">
       <div class="ptext">
         <div class="pcat">Deep Learning · Medical Imaging</div>
         <h3>Breast Cancer Detection on Mammograms</h3>
-        <p>A research project at FAU's Machine Learning and Data Analytics (MaD) Lab, following the patch-to-whole-image approach of Shen et al. (2019) on the CBIS-DDSM dataset. ImageNet-pretrained ResNet50 and VGG16 models were first trained to classify mammogram patches into five classes (background, benign/malignant mass, benign/malignant calcification), reaching 77% accuracy on the independent test set, compared with 63% for a randomly initialised network. The patch classifiers were then extended into whole-image classifiers. Training on 10 overlapping patches per lesion instead of one raised the per-image AUC from 0.71 to 0.76, and up to 0.78 with smaller top layers. Heatmaps were used to check whether the models focused on the lesion regions.</p>
+        <p>A deep learning model that finds and classifies abnormalities in mammograms. Research project at FAU&rsquo;s Machine Learning and Data Analytics Lab, based on a published method (Shen et al., 2019).</p>
+        <p class="res"><b>Result:</b> 77% accuracy on the test set for classifying image regions (63% without pretraining). Detection on whole images improved from an AUC of 0.71 to 0.76.</p>
         <div class="pills"><span>Python</span><span>PyTorch</span><span>ResNet50</span><span>VGG16</span><span>Medical Imaging</span></div>
         <div class="pbtns">
           <a class="pbtn solid" href="https://github.com/sweetyAT/breast_cancer_detection" target="_blank" rel="noopener">Source code</a>
@@ -356,55 +387,6 @@ footer a{color:var(--muted);margin-left:18px}
             <div class="tile" style="--c:#a78bfa"><b>Heatmaps</b><small>Interpretability</small></div>
           </div>
           <div class="note">Accuracy and AUC on an independent test set · 95% CIs from 3,000 bootstrap runs</div>
-        </div>
-      </div>
-    </div>
-
-    <div class="prow flip">
-      <div class="ptext">
-        <div class="pcat">Hackathon · Team project</div>
-        <h3>AI-Driven SAP ABAP Code Parsing</h3>
-        <p>Built with a team at the HUBAP hackathon: a local SAP MCP server connected to GitHub Copilot in Eclipse and VS Code, so developers can ask questions about ABAP code directly in their editor. Code is parsed and stored with Neo4j vector search, MongoDB and Azure Blob Storage, and the MCP server exposes it to Copilot for code understanding and knowledge retrieval.</p>
-        <div class="pills"><span>Python</span><span>MCP</span><span>Neo4j</span><span>MongoDB</span><span>Azure Blob Storage</span><span>GitHub Copilot</span></div>
-      </div>
-      <div class="shot"><img src="img/hackathon.png" alt="Hackathon architecture" onerror="this.remove()">
-        <div class="panel">
-          <div class="ph"><div class="dots"><i></i><i></i><i></i></div><b>Architecture</b><span>HUBAP Hackathon</span></div>
-          <div class="flow"><span>GitHub Copilot (Eclipse / VS Code)</span><em>⇄</em><span>Local SAP MCP server</span></div>
-          <div class="tiles">
-            <div class="tile" style="--c:#34d399"><b>Neo4j</b><small>Vector search</small></div>
-            <div class="tile" style="--c:#60a5fa"><b>MongoDB</b><small>Parsed code</small></div>
-            <div class="tile" style="--c:#fbbf24"><b>Azure Blob</b><small>Source storage</small></div>
-          </div>
-          <div class="note">Ask questions about ABAP code from inside the editor</div>
-        </div>
-      </div>
-    </div>
-
-    <div class="prow">
-      <div class="ptext">
-        <div class="pcat">Data Engineering</div>
-        <h3>Data Quality &amp; Validation Framework</h3>
-        <p>A reusable tool that checks any CSV file for missing values, wrong data types, outliers and schema mismatches before the data is used downstream. Results are shown in a Streamlit interface, with optional Slack alerts when a check fails. A companion pipeline transforms raw CSV files into validated, schema-aligned JSON.</p>
-        <div class="pills"><span>Python</span><span>Pandas</span><span>Streamlit</span><span>Slack API</span></div>
-        <div class="pbtns">
-          <a class="pbtn solid" href="https://github.com/sweetyAT/data_quality_framework" target="_blank" rel="noopener">Source code</a>
-          <a class="pbtn" href="https://github.com/sweetyAT/CSV-JSON-Target-Schema-Data-Transformation-Pipeline" target="_blank" rel="noopener">CSV → JSON pipeline</a>
-        </div>
-      </div>
-      <div class="shot"><img class="bare" src="img/dataquality.png" alt="Data quality framework app" onerror="this.remove()">
-        <div class="panel">
-          <div class="ph"><div class="dots"><i></i><i></i><i></i></div><b>Validation report</b><span>any CSV</span></div>
-          <div class="tiles">
-            <div class="tile" style="--c:#34d399"><b>✓</b><small>Missing values</small></div>
-            <div class="tile" style="--c:#34d399"><b>✓</b><small>Data types</small></div>
-            <div class="tile" style="--c:#fbbf24"><b>!</b><small>Outliers</small></div>
-          </div>
-          <div class="tiles">
-            <div class="tile" style="--c:#34d399"><b>✓</b><small>Schema match</small></div>
-            <div class="tile" style="--c:#60a5fa"><b>UI</b><small>Streamlit</small></div>
-            <div class="tile" style="--c:#a78bfa"><b>Alerts</b><small>Slack</small></div>
-          </div>
         </div>
       </div>
     </div>
