@@ -99,6 +99,7 @@ h2{font-size:30px;margin:0 0 8px;letter-spacing:-.01em}
 .pcat{font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:10px}
 .badge{background:var(--accent);color:#fff;font-size:11px;letter-spacing:.08em;padding:2px 9px;border-radius:999px}
 .ptext h3{font-size:clamp(24px,2.8vw,30px);font-weight:800;margin:0 0 14px;line-height:1.2}
+.job p.jobtxt{color:var(--muted);font-size:15.5px;line-height:1.8;margin:10px 0 14px;max-width:900px}
 .ptext p{color:var(--muted);font-size:15.5px;line-height:1.85;margin:0 0 20px}
 .ptext p.res{color:var(--ink);background:var(--accent-soft);border-left:3px solid var(--accent);padding:10px 14px;border-radius:6px;margin-top:-6px}
 .ptext p.res b{color:var(--accent)}
@@ -403,35 +404,21 @@ footer a{color:var(--muted);margin-left:18px}
         <div class="when">Jul 2026 – Present</div>
         <h3>Junior Data Scientist</h3>
         <div class="where">Evocenta GmbH · Germany</div>
-        <ul>
-          <li>Built an embedding-based intent classifier for a voice and email assistant covering 300+ use cases on AWS ECS.</li>
-          <li>Benchmarked a production AI agent across 1,295 use cases at 87.9% accuracy, identifying model selection as the main failure source.</li>
-          <li>Reduced generic FAQ results in a RAG chatbot from 36% to 2.7% by redesigning how answers are stored in the vector database.</li>
-          <li>Improved answer quality from 82.9% to 85.4% in a DSPy proof of concept; extended a bilingual public-sector voice chatbot in NeMo Guardrails.</li>
-        </ul>
+        <p class="jobtxt">I work on AI assistants that answer phone calls, chats and emails for clients such as the Bundeswehr, DGUV and VHS. I prepare the knowledge the assistant uses, test how often it gives the right answer and find out why it goes wrong, so the team knows what to fix.</p>
         <div class="stack"><span>Python</span><span>DSPy</span><span>AWS Bedrock</span><span>AWS ECS</span><span>NeMo Guardrails</span><span>Claude Code</span></div>
       </div>
       <div class="job">
         <div class="when">May 2025 – Jun 2026</div>
         <h3>Generative AI &amp; Automation Engineer (Intern &amp; Working Student)</h3>
         <div class="where">Hugo Boss AG · Germany</div>
-        <ul>
-          <li>Reduced chatbot hallucinations by 30% by adding a semantic routing layer.</li>
-          <li>Built an Excel-to-Markdown ingestion pipeline rolled out to 17,000+ employees.</li>
-          <li>Benchmarked SaaS and on-prem document parsing with Azure AI Document Intelligence, reaching 100% extraction accuracy on the evaluated set.</li>
-          <li>Added structured logging and monitoring of response times and API usage for production AI systems.</li>
-        </ul>
+        <p class="jobtxt">I worked on the company&rsquo;s internal AI chatbot. I made it give fewer made-up answers by sending each question to the right knowledge source, and built a pipeline that turns Excel files into a format the chatbot can read, used across the company. I also compared tools that read documents automatically.</p>
         <div class="stack"><span>LangChain</span><span>LangGraph</span><span>LlamaIndex</span><span>Azure OpenAI</span><span>CI/CD</span></div>
       </div>
       <div class="job">
         <div class="when">Nov 2023 – Apr 2025</div>
         <h3>Data Scientist (Working Student)</h3>
         <div class="where">Siemens Healthineers AG · Germany</div>
-        <ul>
-          <li>Automated supplier geolocation enrichment, cutting manual updates by 30%.</li>
-          <li>Introduced composite-key validation on supplier master data, improving KPI accuracy by 15%.</li>
-          <li>Built SQL pipelines, forecasting models and Power BI dashboards for supplier analytics.</li>
-        </ul>
+        <p class="jobtxt">I worked with supplier data. I removed duplicate and wrong records and automated manual data updates, so supplier reports and dashboards became more accurate.</p>
         <div class="stack"><span>SQL</span><span>Snowflake</span><span>Power BI</span><span>Python</span></div>
       </div>
     </div>
